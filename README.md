@@ -6,7 +6,7 @@
 <h1 align="center">Hi 👋, I'm Satyajeet Gawali</h1>
 
 <h3 align="center">
-  Aspiring Data Scientist | Machine Learning & AI Engineer
+  Aspiring Data Analyst | Data Scientist |  Machine Learning & AI Engineer
 </h3>
 
 <p align="center">
