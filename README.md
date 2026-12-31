@@ -1,18 +1,1 @@
-# 💫 About Me:
-## 👨‍💻 About Me<br><br>Hi! I'm **Satyajeet Gawali**, an aspiring **Data Scientist & AI/ML Engineer** passionate about transforming data into meaningful insights and building intelligent, real-world solutions.<br><br>🎓 B.Tech Graduate in Robotics & Artificial Intelligence.<br><br>💡 I enjoy working with data, developing machine learning models, exploring AI technologies, and solving real-world problems through practical projects.<br><br>### 🚀 What I Do<br>- 📊 Perform Data Analysis and Exploratory Data Analysis (EDA).<br>- 🐍 Build data-driven solutions using Python, NumPy and Pandas.<br>- 🗄️ Write SQL queries for data extraction, manipulation and analysis.<br>- 🤖 Develop Machine Learning and Deep Learning models.<br>- 🧠 Explore Generative AI, RAG applications and LLM-based solutions.<br>- 📈 Create interactive dashboards and meaningful data visualizations using Power BI.<br><br>### 🛠️ Technical Interests<br>Python | SQL | Machine Learning | Deep Learning | Statistics | Power BI | Data Analytics | Generative AI | RAG | NLP<br><br>### 🎯 Current Focus<br>- Strengthening my Data Science and Machine Learning skills.<br>- Building practical AI/ML projects.<br>- Exploring real-world applications of Generative AI and LLMs.<br>- Continuously improving my problem-solving and technical skills.<br><br>### 🤝 Let's Connect<br>I'm always interested in collaborating on innovative projects, learning new technologies, and connecting with professionals in Data Science, AI and Machine Learning.<br><br>**Turning Data into Insights and Ideas into Intelligent Solutions!** 🚀
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/satyajeet-gawali-816067287) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satyajeetgawali04@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=%white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=plastic&logo=numpy&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SatyajeetGawali04&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=SatyajeetGawali04&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SatyajeetGawali04&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=SatyajeetGawali04&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Hello !!
