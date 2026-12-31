@@ -69,7 +69,7 @@ I believe in continuous learning, hands-on implementation, and improving my prob
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,r" />
+  <img src="https://skillicons.dev/icons?i=python,mysql" />
 </p>
 
 ### 📊 Data Analysis & Visualization
